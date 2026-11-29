@@ -1,1 +1,7 @@
-
+__pycache__/
+spots/
+ohh_*.json
+gtow_*.txt
+actions.csv
+players.csv
+levels.csv
