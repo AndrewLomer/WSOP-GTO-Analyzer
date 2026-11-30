@@ -73,6 +73,7 @@ Players chose the solver's most frequent action in 96 of 162 decisions (59%).
 - More detailed statistical analysis
 - Analysis of different versions of poker other than Texas Hold'em
 - Analyzing preflop play with GTO Wizards preflop ICM solver
+- Create a Learning Machine that learns how to play poker like a player rather than just optimal play, and test its accuracy to players with this
 
 ## Tech Stack
 - Python
